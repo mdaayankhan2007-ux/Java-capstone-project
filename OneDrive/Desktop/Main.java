@@ -656,7 +656,7 @@ class Main {
 
         while (sc.hasNextLine()) {
             try {
-                String input[] = sc.nextLine().split("\\|", -1);
+                String input[] = sc.nextLine().split("\\s*\\|\\s*", -1);
 
                 if (input[0].equalsIgnoreCase("ADD_BOOK")) {
                     addBook(input[1], input[2], input[3]);
